@@ -30,10 +30,10 @@ dataset_info:
     dtype: string
   splits:
   - name: train
-    num_bytes: 596731097
-    num_examples: 67288
-  download_size: 211283497
-  dataset_size: 596731097
+    num_bytes: 597418012
+    num_examples: 67368
+  download_size: 211544268
+  dataset_size: 597418012
 ---
 
 # AI/Tech Dataset
